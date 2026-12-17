@@ -1,0 +1,15 @@
+Data Types : 
+
+ -> Numeric: 
+    
+    1. Int 
+    2. Float 
+
+-> Sequence data Type : 
+
+    1. String - group of char
+    2. List  - uses brackets []
+    3. Dictionary - Uses {Key:Values}
+
+Comments: 
+    Un - Executable part of program uses # for Single line and 
