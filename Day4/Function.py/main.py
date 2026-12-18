@@ -24,3 +24,9 @@ def add(a,b):
     print(z)
 print("Function with parameter without return" )
 add(10,20)
+
+#Passing list argument to function
+list = [1,2,3,4,5]
+def list_arg(list):
+    print(list)
+list_arg(list)
