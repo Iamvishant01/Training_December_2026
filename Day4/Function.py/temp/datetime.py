@@ -1,4 +1,4 @@
 #Code to print current date and time
-import datetime
-d = datetime.datetime.now()
+from datetime import datetime
+d = datetime.now()
 print("Current date and time is: ", d)
