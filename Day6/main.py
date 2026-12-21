@@ -1,12 +1,13 @@
 class MyClass:
-    name = None
+    name = None #Important: Global Variables : Inside class but outside method
     age = None
     address = None
 
-    def userInfo(self,n,a,add):#Local variables = Parameters
+    #Definition: Method
+    def userInfo(self,n,a,add):#Local variables = Parameters 
         self.name = n
         self.age = a 
-        self.address = add
+        self.address = add 
 
     def display_user(self):
         print("\n********** User Info ***************")
@@ -15,6 +16,6 @@ class MyClass:
         print("Address : ",self.address)
         print("\n************ End *****************\n")
 
-M = MyClass()
+M = MyClass() 
 M.userInfo("Vishant",23,"Banglore")
 M.display_user()
