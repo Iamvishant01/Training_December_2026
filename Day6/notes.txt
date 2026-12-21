@@ -42,6 +42,9 @@ is a special type of method without return type , private variables and methods 
         4) Traditionally constructor overiding and overloading is restricted but we can achieve through keyword length arguments.
 
 
+### Note :
+
+* Constructor Name and user defined class name are always same 
 ###  Syntax of Constructor : 
 
 ```python
