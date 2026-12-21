@@ -1,0 +1,14 @@
+DEFINITION:
+self represents the current instance of a class.
+
+EXAMPLE:
+Student class with self parameter.
+
+TODO:
+Practice more examples.
+
+IMPORTANT:
+self is not a Python keyword.
+
+REMEMBER:
+It is the first parameter of an instance method.
