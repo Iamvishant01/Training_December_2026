@@ -70,4 +70,17 @@ def __init__(self,parameter)
 
     - constructor having default paramter with formal arguments and self keywords
 
- 
+
+ # Encapsulation
+
+it is the process of binding and hiding states and behaviour of object into single entity or container.
+
+1. How to encapsulate
+   
+    make the global variable private using access specifier to design getter() and setter() methods to the access and update the private variables .
+   
+2. Main Purpose
+
+       1. data hinding : restricts direct access by making global variable private and provide indirect access through getter () and setter () method .
+
+       
