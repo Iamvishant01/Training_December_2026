@@ -1,15 +1,14 @@
-class node:
-    def __init__(self,d):
-        self.data=d
-        self.next=None
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+
 class singlylinkedlist:
-    head=None
-    tail=None
-    size=None
     def __init__(self):
-        self.head
-        self.tail
-        self.size=0
+        self.head = None
+        self.tail = None
+        self.size = 0
 
     def lent(self):
         return self.size
@@ -20,25 +19,26 @@ class singlylinkedlist:
    # -->insert at begining
 
     def addfirst(self,data):
-        no=node(data)
+        no=Node(data)
         no.next=self.head
         self.head=no
 
         if self.tail is None:
             self.tail=no
-            self.size=self.size+1
+        self.size=self.size+1
 
     def addlast(self,data):
-        no=node(data)
+        no=Node(data)
         if self.tail is None:
-            self.tail=self.tail=self.head=node
+            self.head=no
+            self.tail=no
         else:
             self.tail.next=no
-            self.tail=node
-            self.size=self.size+1
+            self.tail=no
+        self.size=self.size+1
 
     def add_at_index(self,index,data):
-        if index<=0 or index > self.size:
+        if index<0 or index > self.size:
             raise IndexError("Index Out Of Range")
         if index == 0:
             self.addfirst(data)
@@ -46,6 +46,26 @@ class singlylinkedlist:
         if index == self.size:
             self.addlast(data)
             return
+        temp = self.head
+
+        for _ in range(index -1):
+            temp = temp.next
+
+        node = Node(data)
+        node.next = temp.next
+        temp.next = node
+        temp.next = node
+        self.size = self.size+1
+
+    def delete_First(self):
+        if self.isEmpty():
+            raise IndexError("Linked List is empty")
+        data = self.head.data
+        self.head = self.head.next
+        self.size -= 1
+        if self.isEmpty():
+            self.tail = None
+        return data
     
     def display(self):
            temp=self.head
@@ -59,4 +79,6 @@ s.addfirst(10)
 s.addfirst(20)
 s.addfirst(30)
 s.addlast(99)
+s.add_at_index(2,40)
+s.delete_First()
 s.display()
