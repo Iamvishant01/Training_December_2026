@@ -68,6 +68,38 @@ class singlylinkedlist:
             self.tail = None
         return remove
     
+    def delete_Last(self):
+        if self.isEmpty():
+            raise IndexError("List is Empty")
+
+        if self.size == 1 :
+            return self.delete_First()
+
+        temp = self.head
+        while temp.next is not self.tail:
+            temp = temp.next
+
+        remove = self.tail.data
+        temp.next = None
+        self.tail = temp
+        self.size = self.size -1 
+
+        return remove
+
+    def delete_at_index(self,index):
+        if index < 0 or index >= self.size:
+            raise IndexError("Index not found")
+        if index == 0 :
+            return self.delete_First()
+        if index == self.size - 1:
+            return self.delete_Last()
+        temp = self.head
+        for _ in range(index-1):
+            temp = temp.next
+        remove = temp.next.next
+        self.size = self.size -1 
+        return remove
+
     def display(self):
            temp=self.head
            while temp is not None:
@@ -82,4 +114,6 @@ s.addfirst(30)
 s.addlast(99)
 s.add_at_index(2,40)
 s.delete_First()
+s.delete_Last()
+s.delete_at_index(1)
 s.display()
