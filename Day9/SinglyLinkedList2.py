@@ -60,12 +60,13 @@ class singlylinkedlist:
     def delete_First(self):
         if self.isEmpty():
             raise IndexError("Linked List is empty")
-        data = self.head.data
+        remove = self.head.data
         self.head = self.head.next
         self.size -= 1
-        if self.isEmpty():
+
+        if self.head is None:
             self.tail = None
-        return data
+        return remove
     
     def display(self):
            temp=self.head
