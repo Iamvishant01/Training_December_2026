@@ -1,8 +1,7 @@
-class Node:
+class node:
     def __init__(self,d):
-        self.data= d
+        self.data=d
         self.next=None
-        
 class singlylinkedlist:
     head=None
     tail=None
@@ -37,8 +36,17 @@ class singlylinkedlist:
             self.tail.next=no
             self.tail=node
             self.size=self.size+1
-   
 
+    def add_at_index(self,index,data):
+        if index<=0 or index > self.size:
+            raise IndexError("Index Out Of Range")
+        if index == 0:
+            self.addfirst(data)
+            return
+        if index == self.size:
+            self.addlast(data)
+            return
+    
     def display(self):
            temp=self.head
            while temp is not None:
