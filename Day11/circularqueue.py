@@ -19,4 +19,9 @@ class CircularQueue:
     def isFull(Self):
         return self.size == self.capacity
 
-    def 
+    def sizeQueue(self):
+        return self.size
+    def enQueue(self,data):
+        if self.isFull():
+            print("Queue is overflow")
+    
