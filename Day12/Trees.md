@@ -5,8 +5,6 @@ represents the parent-child relationship
 
 tree terminology :
 
-
-
 1. root : topmost node - has no parent 
 2. node : the element that store the data (value)
 3. edge : a connected between two nodes
@@ -19,4 +17,19 @@ tree terminology :
 10. Depth : Number of edges from thr root node to a particular node
 
 11. height : number of edges on the longest path from root node to leaf node
-12. 
+
+tyeps of tree:
+1.General (simple) tree : a node can have any number of children.
+2. binary tree : Each node csn have at most two children : L&R
+3. binary search tree :
+4. full binary tree:
+5. complete binary tree :
+6. perfect binary tree :
+7. balanced tree (b-tree):
+
+tree traversal :
+preorder :root - left -right
+inorder :left - root - right
+postorder: left - right - root
+level order : visit level by level from left to right (using queue)
+"""
