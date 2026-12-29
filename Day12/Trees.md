@@ -32,3 +32,5 @@ it is a non linear data structure made up of nodes and connected by edges , it r
 2. inorder : left - root - right
 3. postorder : left - right - root
 4. level order : visit level by level from left to right (using queue)
+
+10 20 40 50 30 60 
