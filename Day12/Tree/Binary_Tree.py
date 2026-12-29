@@ -80,3 +80,4 @@ print("\nLevel Order:")
 tree.LevelOrder()
 
 print("\nHeight:", tree.Height(tree.root))
+print("Count Node:", tree.countNode(tree.root))
