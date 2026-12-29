@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="24" fill="url(#bg)"/>
+  <text x="600" y="70" fill="#ffffff" font-family="Segoe UI,Arial" font-size="38" font-weight="700" text-anchor="middle">Python &amp; Data Structures Learning Journey</text>
+  <text x="600" y="105" fill="#bfdbfe" font-family="Segoe UI,Arial" font-size="18" text-anchor="middle">Basics → Collections → Functions → OOP → Linked Lists → Queues → Trees</text>
+  <g fill="#e0f2fe" stroke="#93c5fd" stroke-width="3">
+    <circle cx="120" cy="175" r="38"/>
+    <circle cx="300" cy="175" r="38"/>
+    <circle cx="480" cy="175" r="38"/>
+    <circle cx="660" cy="175" r="38"/>
+    <circle cx="840" cy="175" r="38"/>
+    <circle cx="1020" cy="175" r="38"/>
+  </g>
+  <g stroke="#93c5fd" stroke-width="5" stroke-linecap="round">
+    <line x1="158" y1="175" x2="262" y2="175"/>
+    <line x1="338" y1="175" x2="442" y2="175"/>
+    <line x1="518" y1="175" x2="622" y2="175"/>
+    <line x1="698" y1="175" x2="802" y2="175"/>
+    <line x1="878" y1="175" x2="982" y2="175"/>
+  </g>
+  <g fill="#0f172a" font-family="Segoe UI,Arial" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="120" y="181">Basics</text>
+    <text x="300" y="181">Collections</text>
+    <text x="480" y="181">Functions</text>
+    <text x="660" y="181">OOP</text>
+    <text x="840" y="181">Lists</text>
+    <text x="1020" y="181">Queues</text>
+  </g>
+</svg>
