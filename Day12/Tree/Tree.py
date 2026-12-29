@@ -31,3 +31,13 @@ class Tree:
         self.PostOrder(node.left)
         self.PostOrder(node.right)
         self.PostOrder(node.data,end="")
+
+t = Tree()
+t.root = Node(10)
+t.root.left = Node(20)
+t.root.right = Node(30)
+t.root.left.left = Node(40)
+t.root.left.right = Node(50)
+t.root.right.left = Node(60)
+print("Preorder: ")
+t.preorder(t.root)
