@@ -1,3 +1,5 @@
+from collections import deque as d
+
 class Node:
     data = None
     left = None
@@ -32,14 +34,38 @@ class BinaryTree:
         self.postorder(node.right)
         print(node.data, end=" ")
 
+    def LevelOrder(self):
+        if self.root is None:
+            return
+
+        queue = d([self.root])
+        while queue:
+            temp = queue.popleft()
+            print(temp.data, end=" ")
+            if temp.left:
+                queue.append(temp.left)
+            if temp.right:
+                queue.append(temp.right)
+
+    def countNode(self,node):
+        if node is None:
+            return 0
+        return 1 + self.countNode(node.left) + self.countNode(node.right)
+
+    def Height(self,node):
+        if node is None:
+            return 0
+        return 1 + max(self.Height(node.left), self.Height(node.right))
+    
+
 
 tree = BinaryTree()
-tree.root = Node(10)
-tree.root.left = Node(20)
-tree.root.right = Node(30)
-tree.root.left.left = Node(40)
-tree.root.left.right = Node(50)
-tree.root.right.left = Node(60)
+tree.root = Node("A")
+tree.root.left = Node("B")
+tree.root.right = Node("C")
+tree.root.left.left = Node("D")
+tree.root.left.right = Node("E")
+tree.root.right.left = Node("F")
 
 print("Preorder:")
 tree.preorder(tree.root)
@@ -49,3 +75,8 @@ tree.inorder(tree.root)
 
 print("\nPostorder:")
 tree.postorder(tree.root)
+
+print("\nLevel Order:")
+tree.LevelOrder()
+
+print("\nHeight:", tree.Height(tree.root))
