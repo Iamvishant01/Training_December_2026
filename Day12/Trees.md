@@ -1,9 +1,8 @@
 # Tree 
 
-it is a non linear data structure made up of nodes and connected by edges , it 
-represents the parent-child relationship 
+it is a non linear data structure made up of nodes and connected by edges , it represents the parent-child relationship 
 
-tree terminology :
+## Tree  terminology :
 
 1. root : topmost node - has no parent 
 2. node : the element that store the data (value)
@@ -15,11 +14,11 @@ tree terminology :
 8. internal node : a node that has atleast one child
 9. subtree : tree inside an another tree
 10. Depth : Number of edges from thr root node to a particular node
-
 11. height : number of edges on the longest path from root node to leaf node
 
-tyeps of tree:
-1.General (simple) tree : a node can have any number of children.
+## Types  of tree:
+
+1. General (simple) tree : a node can have any number of children.
 2. binary tree : Each node csn have at most two children : L&R
 3. binary search tree :
 4. full binary tree:
@@ -27,9 +26,9 @@ tyeps of tree:
 6. perfect binary tree :
 7. balanced tree (b-tree):
 
-tree traversal :
-preorder :root - left -right
-inorder :left - root - right
-postorder: left - right - root
-level order : visit level by level from left to right (using queue)
-"""
+## Tree  traversal :
+
+1. preorder : root - left -right
+2. inorder : left - root - right
+3. postorder : left - right - root
+4. level order : visit level by level from left to right (using queue)
