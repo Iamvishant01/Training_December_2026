@@ -22,7 +22,7 @@ class Tree:
         if node is None:
             return
         self.Inorder(node.left)#Left
-        self.Inorder(node.data,end="") #Root
+        print(node.data, end="") #Root
         self.Inorder(node.right)#right
 
     def PostOrder(self,node): #Left right root
@@ -30,7 +30,7 @@ class Tree:
             return
         self.PostOrder(node.left)
         self.PostOrder(node.right)
-        self.PostOrder(node.data,end="")
+        print(node.data, end="")
 
 t = Tree()
 t.root = Node(10)
@@ -41,3 +41,7 @@ t.root.left.right = Node(50)
 t.root.right.left = Node(60)
 print("Preorder: ")
 t.preorder(t.root)
+print("\n -------------- \n PostOrder :")
+t.PostOrder(t.root)
+print("\n -------------- \n Inorder :")
+t.Inorder(t.root)
