@@ -33,7 +33,6 @@ class CircularLinkedList:
         self.size+=1
 
     def addLast(self,data): 
-        # By AI
         node=Node(data)
 
         if self.head is None:
@@ -44,12 +43,11 @@ class CircularLinkedList:
             last=self.head
             while last.next!=self.head:
                 last=last.next
+                node.next = self.head
+                self.tail = node
+            
+            self.size += 1
 
-            last.next=node
-            node.next=self.head
-            self.tail=node
-
-        self.size+=1
     def isSearch(self,find):
         if self.head is None:
             return False
@@ -58,7 +56,7 @@ class CircularLinkedList:
 
         while True:
             if temp.data== find:
-                print("element found at position :",position)
+                print("Element found at position :",position)
                 return True
             temp=temp.next
             position += 1
@@ -87,4 +85,5 @@ c.addFirst(20)
 c.addFirst(30)
 c.addLast(40)
 c.display()
+print("----------")
 c.isSearch(30)

@@ -1,0 +1,16 @@
+        node=Node(data)
+
+        if self.head is None:
+            self.head=node
+            self.tail=node
+            node.next=node
+        else:
+            last=self.head
+            while last.next!=self.head:
+                last=last.next
+
+            last.next=node
+            node.next=self.head
+            self.tail=node
+
+        self.size+=1
