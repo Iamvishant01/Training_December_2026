@@ -40,7 +40,7 @@ class CircularLinkedList:
         temp = self.head 
         position =1
 
-        while true :
+        while True:
             if temp.data== find:
                 print("element found ata position :",position)
                 return True
